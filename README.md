@@ -8,13 +8,13 @@ Les fichiers sans extension sont regroupés dans un dossier dédié nommé SANS_
 
 **Fonctionnalités**
 
-Organisation automatique : Crée automatiquement les dossiers nécessaires.
+*Organisation automatique* : Crée automatiquement les dossiers nécessaires.
 
-Gestion des extensions : Convertit les extensions en majuscules pour une uniformité parfaite.
+*Gestion des extensions* : Convertit les extensions en majuscules pour une uniformité parfaite.
 
-Gestion des fichiers sans extension : Regroupe les fichiers atypiques au même endroit.
+*Gestion des fichiers sans extension* : Regroupe les fichiers atypiques au même endroit.
 
-Sécurité : Utilise la bibliothèque standard pathlib pour des manipulations de chemins robustes et shutil pour le déplacement des fichiers.
+*Sécurité* : Utilise la bibliothèque standard pathlib pour des manipulations de chemins robustes et shutil pour le déplacement des fichiers.
 
 **Prérequis**
 
