@@ -38,7 +38,7 @@ DOSSIER_A_TRIER = "C:/Users/VotreNom/Downloads"
 # Exemple pour Linux
 DOSSIER_A_TRIER = "/home/utilisateur/Vidéos"
 
-🖥 Utilisation
+**Utilisation**
 
 Ouvrez un terminal dans le répertoire contenant le script et lancez la commande suivante :
 
