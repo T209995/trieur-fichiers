@@ -2,9 +2,9 @@
 
 **Description**
 
-Vous avez un dossier "Téléchargements" ou "Documents" rempli de fichiers en désordre ? Ce script parcourt un dossier cible, identifie l'extension de chaque fichier (ex: .jpg, .pdf, .mp4) et les déplace automatiquement dans des dossiers nommés selon ces extensions (ex: /JPG, /PDF, /MP4).
+*Vous avez un dossier "Téléchargements" ou "Documents" rempli de fichiers en désordre ? Ce script parcourt un dossier cible, identifie l'extension de chaque fichier (ex: .jpg, .pdf, .mp4) et les déplace automatiquement dans des dossiers nommés selon ces extensions (ex: /JPG, /PDF, /MP4).*
 
-Les fichiers sans extension sont regroupés dans un dossier dédié nommé SANS_EXTENSION.
+***Les fichiers sans extension sont regroupés dans un dossier dédié nommé SANS_EXTENSION.***
 
 **Fonctionnalités**
 
